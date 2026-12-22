@@ -242,6 +242,7 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         }
 
         setTermuxTerminalViewAndClients();
+        MyDesign.attach(this);
 
         setTerminalToolbarView(savedInstanceState);
 
