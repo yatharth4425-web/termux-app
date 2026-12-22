@@ -26,6 +26,8 @@ public class MyDesign {
     public static void attach(final TermuxActivity a) {
         final LinearLayout root = a.findViewById(R.id.activity_termux_root_view);
         root.setBackgroundColor(Color.parseColor("#0D0F17"));
+        final View extraKeys = a.findViewById(R.id.terminal_toolbar_view_pager);
+root.post(() -> extraKeys.setVisibility(View.GONE));
 
         // Header
         LinearLayout header = column(a);
